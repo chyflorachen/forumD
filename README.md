@@ -1,4 +1,12 @@
 # esssss
+```mermaid
+flowchart TD
+    A[前端 Vue3] -- Tauri invoke/command --> B[后端 Rust Tauri]
+    A -- WebSocket JSON-RPC --> C[板卡设备 Mongoose]
+    C -- 响应或结果 --> A
+    B -- 结果返回 --> A
+```
+
 
 #### 介绍
 {**以下是 Gitee 平台说明，您可以替换此简介**
