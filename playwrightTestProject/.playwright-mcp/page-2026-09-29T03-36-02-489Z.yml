@@ -1,0 +1,27 @@
+- generic [ref=e60]:
+  - generic [ref=e61]: Welcome!
+  - generic [ref=e63]:
+    - generic [ref=e64]: 欢迎注册软件工厂
+    - generic [ref=e65]:
+      - generic [ref=e66] [cursor=pointer]: 手机号注册
+      - generic [ref=e67] [cursor=pointer]: 邮箱注册
+    - generic [ref=e68]:
+      - generic [ref=e74]:
+        - generic [ref=e75]: 
+        - textbox "请输入4-15位用户名，以字母开头，只能使用字母和数字" [ref=e78]
+      - generic [ref=e84]:
+        - generic [ref=e85]: 
+        - textbox "请输入手机号" [ref=e88]
+      - generic [ref=e94]:
+        - generic [ref=e95]: 
+        - textbox "请输入8-16位密码，区分大小写、不能使用空格" [ref=e98]
+        - img "eye-invisible" [ref=e100] [cursor=pointer]
+      - generic [ref=e109]:
+        - generic [ref=e110]: 
+        - textbox "请确认密码" [ref=e113]
+        - img "eye-invisible" [ref=e115] [cursor=pointer]
+      - button "注 册" [ref=e124] [cursor=pointer]
+    - generic [ref=e126]:
+      - text: 已有账号，
+      - link "立即登录" [ref=e127] [cursor=pointer]:
+        - /url: /login

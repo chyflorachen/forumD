@@ -1,0 +1,24 @@
+- generic [ref=f1e7]:
+  - generic [ref=f1e8]: Welcome!
+  - generic [ref=f1e10]:
+    - generic [ref=f1e11]: 欢迎登录软件工厂
+    - generic [ref=f1e12]:
+      - generic [ref=f1e15]:
+        - generic [ref=f1e18]:
+          - generic [ref=f1e19]: 
+          - textbox "请输入账号" [invalid] [ref=f1e22]
+        - generic [ref=f1e57]: 请输入账号
+      - generic [ref=f1e25]:
+        - generic [ref=f1e28]:
+          - generic [ref=f1e29]: 
+          - textbox "请输入密码" [invalid] [ref=f1e32]
+          - img "eye-invisible" [ref=f1e34] [cursor=pointer]
+        - generic [ref=f1e60]: 请输入密码
+      - generic [ref=f1e43] [cursor=pointer]:
+        - checkbox "下次自动登录" [ref=f1e45]
+        - generic [ref=f1e47]: 下次自动登录
+      - button "登 录" [active] [ref=f1e53] [cursor=pointer]
+    - generic [ref=f1e55]:
+      - text: 没有账号？
+      - link "去注册" [ref=f1e56] [cursor=pointer]:
+        - /url: /register
