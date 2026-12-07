@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新建解决方案 - JS智能联合创新社区</title>
+    <style>
+        @font-face {
+            font-family: 'HelloFont WenYiHei';
+            src: url('../images/字由文艺黑.ttf') format('truetype');
+            font-weight: normal;
+        }
+        @font-face {
+            font-family: 'Alibaba PuHuiTi';
+            src: url('../images/Alibaba-PuHuiTi-Regular.ttf') format('truetype');
+            font-weight: normal;
+        }
+        @font-face {
+            font-family: 'Alibaba PuHuiTi';
+            src: url('../images/Alibaba-PuHuiTi-Medium.ttf') format('truetype');
+            font-weight: 500;
+        }
+        @font-face {
+            font-family: 'Douyin Sans';
+            src: url('../images/DouyinSansBold.otf') format('opentype');
+            font-weight: normal;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-weight: normal !important; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background-color: #040017;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+        #app { display: flex; flex-direction: column; min-height: 100vh; background-color: #040017; }
+        .container { width: 1600px; margin: 0 auto; flex: 1; }
+        .nav-items {
+            padding: 13px 45px;
+            background-color: rgba(255, 255, 255, 0.078);
+            border: 1px solid rgba(255, 255, 255, 0.239);
+            border-radius: 32px;
+            backdrop-filter: blur(20.85px) brightness(0.96);
+        }
+        .headerNav { justify-content: space-between; }
+
+        .hero-bg-mask {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            transform: translateX(-50%);
+            width: 1757px;
+            height: 536px;
+            pointer-events: none;
+            z-index: 10;
+            background-image: url(./images/mask.png);
+            background-size: 100% 115%;
+            background-position-y: -96px;
+        }
+        .hero-section {
+            position: relative;
+            padding: 60px 0;
+            display: flex;
+            flex-direction: column;
+            z-index: 11;
+            align-items: center;
+            overflow: hidden;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .hero-title {
+            font-family: 'Douyin Sans', sans-serif;
+            font-weight: bold;
+            text-align: left;
+            line-height: 86px;
+            color: #fff;
+            display: flex;
+        }
+        .hero-title .title-char {
+            display: block;
+            opacity: 0;
+            font-size: 72px;
+            animation: fadeInCharZone .5s ease-out forwards;
+        }
+        .hero-title > span { margin: 0 20px; display: flex; }
+        .hero-title > span:nth-child(2) .title-char {
+            background: linear-gradient(90deg, #9062f6 2.81%, #d0c4fd 56.71%, #ffad81 97.96%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: transparent;
+        }
+        @keyframes fadeInCharZone {
+            0% { opacity: 0; filter: blur(20px); }
+            100% { opacity: 1; filter: blur(0); }
+        }
+
+        .form-card {
+            background: rgba(163, 197, 252, 0.09);
+            border-radius: 24px;
+            padding: 50px 56px 60px;
+            margin-bottom: 80px;
+            position: relative;
+        }
+        .form-header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 20px;
+        }
+        .form-back {
+            width: 32px;
+            height: 32px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+        }
+        .form-page-title {
+            color: #fff;
+            font-size: 18px;
+            font-family: 'Alibaba PuHuiTi', sans-serif;
+            font-weight: 500;
+            line-height: 24px;
+        }
+        .form-subtitle {
+            color: #a0a8c0;
+            font-size: 14px;
+            font-family: 'Alibaba PuHuiTi', sans-serif;
+            font-weight: 400;
+            line-height: 24px;
+            margin-bottom: 40px;
+            margin-left: 46px;
+        }
+        .form-group { margin-bottom: 30px; }
+        .form-label {
+            color: #fff;
+            font-size: 15px;
+            font-family: 'Alibaba PuHuiTi', sans-serif;
+            line-height: 24px;
+            margin-bottom: 10px;
+            display: block;
+        }
+        .form-label .required { color: #ff4648; margin-right: 4px; }
+        .form-input {
+            width: 100%;
+            height: 48px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.11);
+            border-radius: 8px;
+            color: #fff;
+            font-size: 15px;
+            font-family: 'Alibaba PuHuiTi', sans-serif;
+            padding: 0 18px;
+            outline: none;
+        }
+        .form-input::placeholder { color: #a1a7b9; }
+        .form-textarea {
+            width: 100%;
+            height: 200px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.11);
+            border-radius: 8px;
+            color: #fff;
+            font-size: 15px;
+            font-family: 'Alibaba PuHuiTi', sans-serif;
+            padding: 18px;
+            outline: none;
+            resize: vertical;
+        }
+        .form-textarea::placeholder { color: #a1a7b9; }
+        .form-row { display: flex; gap: 20px; }
+        .form-row .form-group { flex: 1; }
+        .form-select {
+            width: 100%;
+            height: 48px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.11);
+            border-radius: 8px;
+            color: #a0a8c0;
+            font-size: 15px;
+            font-family: 'Alibaba PuHuiTi', sans-serif;
+            padding: 0 18px;
+            outline: none;
+            appearance: none;
+            cursor: pointer;
+        }
+        .form-select option { background: #1a1a2e; color: #fff; }
+        .form-upload-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .form-upload-btn {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 12px;
+            border: 1px solid rgba(167, 139, 250, 0.3);
+            border-radius: 8px;
+            background: transparent;
+            color: rgb(196, 181, 253);
+            font-size: 12px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .form-upload-btn:hover {
+            background: rgba(139, 92, 246, 0.1);
+            border-color: rgba(167, 139, 250, 0.5);
+        }
+        .form-upload-btn svg {
+            width: 14px;
+            height: 14px;
+        }
+        .form-upload-input {
+            display: none;
+        }
+        .xq-file-chip {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 12px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(167, 139, 250, 0.16);
+            margin-top: 10px;
+        }
+        .xq-file-chip svg {
+            width: 18px;
+            height: 18px;
+            stroke: rgb(196, 181, 253);
+            flex-shrink: 0;
+        }
+        .xq-file-chip-name {
+            flex: 1;
+            font-size: 13px;
+            color: rgb(238, 240, 251);
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .xq-file-chip-size {
+            font-size: 11.5px;
+            color: rgb(111, 108, 148);
+            flex-shrink: 0;
+        }
+        .xq-file-chip-remove {
+            width: 22px;
+            height: 22px;
+            border-radius: 6px;
+            border: none;
+            background: transparent;
+            color: rgb(111, 108, 148);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .xq-file-chip-remove:hover {
+            background: rgba(255, 255, 255, 0.07);
+            color: rgb(238, 240, 251);
+        }
+        .xq-file-chip-remove svg {
+            width: 14px;
+            height: 14px;
+            stroke: currentColor;
+        }
+        .form-actions { display: flex; justify-content: flex-end; gap: 16px; padding-top: 20px; }
+        .btn {
+            padding: 12px 36px;
+            border-radius: 12px;
+            font-size: 16px;
+            font-family: 'Alibaba PuHuiTi', sans-serif;
+            font-weight: 500;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s;
+        }
+        .btn-submit {
+            background: linear-gradient(135deg, #8753f4 0%, #ea9354 100%);
+            border: 1px solid rgba(255, 255, 255, 0.51);
+            color: #fff;
+        }
+        .btn-submit:hover { transform: translateY(-1px); }
+        .btn-cancel {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.07) 100%);
+            border: 1px solid rgba(213, 203, 254, 0.13);
+            color: #a0a8c0;
+        }
+
+        /* Tools Section */
+        .tools-section { margin-bottom: 30px; }
+        .tools-section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 16px;
+        }
+        .tools-section-title {
+            color: #fff;
+            font-size: 15px;
+            font-family: 'Alibaba PuHuiTi', sans-serif;
+            line-height: 24px;
+        }
+        .btn-add-tool {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 16px;
+            background: linear-gradient(135deg, rgba(135, 83, 244, 0.3) 0%, rgba(234, 147, 84, 0.3) 100%);
+            border: 1px solid rgba(213, 203, 254, 0.3);
+            border-radius: 8px;
+            color: #d5cbfe;
+            font-size: 13px;
+            font-family: 'Alibaba PuHuiTi', sans-serif;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .btn-add-tool:hover {
+            background: linear-gradient(135deg, rgba(135, 83, 244, 0.5) 0%, rgba(234, 147, 84, 0.5) 100%);
+            border-color: rgba(213, 203, 254, 0.5);
+        }
+        .btn-add-tool svg { width: 16px; height: 16px; }
+        .tool-group {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(213, 203, 254, 0.1);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 16px;
+            position: relative;
+        }
+        .tool-group-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 16px;
+        }
+        .tool-group-title {
+            color: #d5cbfe;
+            font-size: 14px;
+            font-family: 'Alibaba PuHuiTi', sans-serif;
+        }
+        .btn-remove-tool {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            background: rgba(255, 80, 80, 0.15);
+            border: 1px solid rgba(255, 80, 80, 0.3);
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .btn-remove-tool:hover {
+            background: rgba(255, 80, 80, 0.3);
+            border-color: rgba(255, 80, 80, 0.5);
+        }
+        .btn-remove-tool svg { width: 14px; height: 14px; }
+
+        .footer {
+            margin-top: auto;
+            padding-top: 80px;
+            padding-bottom: 24px;
+            width: 1600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .footer__divider { border-bottom: 1px solid rgb(213, 203, 254); opacity: 0.175; margin-bottom: 24px; }
+        .footer__text {
+            color: rgb(244, 242, 255);
+            font-size: 12px;
+            font-family: 'Alibaba PuHuiTi', sans-serif;
+            text-align: center;
+            line-height: 22.4px;
+        }
+
+        @media (max-width: 1640px) {
+            .container, .footer { width: 100%; padding: 0 24px; }
+            .hero-bg-mask { width: 120%; }
+        }
+        @media (max-width: 1440px) {
+            .hero-title { font-size: 56px; }
+        }
+        @media (max-width: 1024px) {
+            .hero-title { font-size: 36px; }
+            .hero-bg-mask { display: none; }
+        }
+        @media (max-width: 768px) {
+            .hero-section { padding-top: 60px; padding-bottom: 60px; }
+            .hero-title { font-size: 28px; }
+            .form-card { padding: 30px 20px; }
+            .form-row { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <div id="app">
+        <div class="hero-bg-mask"></div>
+
+        <div class="container">
+            <div id="headerMount"></div>
+
+            <section class="hero-section">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span>
+                            <span class="title-char" style="animation-delay: .15s;">新</span>
+                            <span class="title-char" style="animation-delay: .3s;">建</span>
+                            <span class="title-char" style="animation-delay: .45s;">解</span>
+                            <span class="title-char" style="animation-delay: .60s;">决</span>
+                            <span class="title-char" style="animation-delay: .75s;">方</span>
+                            <span class="title-char" style="animation-delay: .90s;">案</span>
+                        </span>
+                    </h1>
+                </div>
+            </section>
+
+            <div class="form-card">
+                <div class="form-header">
+                    <a href="./index.html" class="form-back">
+                        <svg viewBox="0 0 20 20"><path d="M12 4l-6 6 6 6" stroke="#d5cbfe" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+                    </a>
+                    <h2 class="form-page-title" id="formTitle">创建解决方案</h2>
+                </div>
+                <p class="form-subtitle" id="formSubtitle">填写解决方案的基本信息，带 * 号为必填项。</p>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label"><span class="required">*</span>标题</label>
+                        <input class="form-input" id="solutionTitle" placeholder="请输入解决方案标题" />
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label"><span class="required">*</span>类型</label>
+                        <select class="form-select" id="solutionType">
+                            <option value="">请选择类型</option>
+                            <option value="大模型与智能体">大模型与智能体</option>
+                            <option value="智能操作系统">智能操作系统</option>
+                            <option value="芯片集成与应用">芯片集成与应用</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label"><span class="required">*</span>发布单位</label>
+                        <input class="form-input" id="solutionOrg" placeholder="请输入发布单位名称" />
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">文件上传</label>
+                    <div class="form-upload-group">
+                        <label class="form-upload-btn" for="solutionFileInput">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/>
+                            </svg>
+                            上传文件
+                        </label>
+                        <input type="file" id="solutionFileInput" class="form-upload-input" />
+                    </div>
+                    <div id="solutionFileChipWrap"></div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label"><span class="required">*</span>描述</label>
+                    <textarea class="form-textarea" id="solutionDesc" placeholder="请输入解决方案的简短描述"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">具体内容</label>
+                    <textarea class="form-textarea" id="solutionContent" placeholder="请输入解决方案的详细内容（支持HTML格式）"></textarea>
+                </div>
+
+                <!-- 可信工具 -->
+                <div class="tools-section">
+                    <div class="tools-section-header">
+                        <label class="tools-section-title">可信工具（可选）</label>
+                        <button type="button" class="btn-add-tool" id="addToolBtn">
+                            <svg viewBox="0 0 20 20" fill="none"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                            添加工具
+                        </button>
+                    </div>
+                    <div id="toolsContainer"></div>
+                </div>
+
+                <div class="form-actions">
+                    <button class="btn btn-cancel" onclick="history.back()">取消</button>
+                    <button class="btn btn-submit" id="submitBtn">保存</button>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <div class="footer__divider"></div>
+            <p class="footer__text">@ 2026 JS智能联合创新社区</p>
+        </footer>
+    </div>
+
+    <script src="./data.js"></script>
+    <script src="../js/db.js"></script>
+    <script src="../js/header.js"></script>
+    <script>
+        // 上传文件到 /data/solution
+        async function uploadFile(file, type) {
+            var ext = file.name.split('.').pop();
+            var timestamp = Date.now();
+            var random = Math.random().toString(36).substring(2, 8);
+            var fileName = type + '_' + timestamp + '_' + random + '.' + ext;
+            var url = '/data/solution/' + encodeURIComponent(fileName);
+
+            try {
+                var resp = await fetch(url, {
+                    method: 'PUT',
+                    credentials: 'include',
+                    body: file
+                });
+                if (resp.status === 404) {
+                    // 文件夹不存在，先创建
+                    await fetch('/data/solution/', {
+                        method: 'PUT',
+                        credentials: 'include',
+                        headers: { 'Content-Type': 'application/json; charset=utf-8' },
+                        body: JSON.stringify({ store: 'solution', items: [] }, null, 2)
+                    });
+                    // 重试上传文件
+                    resp = await fetch(url, {
+                        method: 'PUT',
+                        credentials: 'include',
+                        body: file
+                    });
+                }
+                if (!resp.ok) throw new Error('HTTP ' + resp.status);
+                return { url: url };
+            } catch (err) {
+                throw err;
+            }
+        }
+
+        // 渲染文件chip
+        function renderSolutionFileChip() {
+            var wrap = document.getElementById('solutionFileChipWrap');
+            if (!wrap) return;
+
+            if (!window.solutionFile) {
+                wrap.innerHTML = '';
+                return;
+            }
+
+            var sizeKB = (window.solutionFile.size / 1024).toFixed(0);
+            var sizeLabel = sizeKB > 1024 ? (sizeKB / 1024).toFixed(1) + 'MB' : sizeKB + 'KB';
+            wrap.innerHTML = '<div class="xq-file-chip">' +
+                '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>' +
+                '<div class="xq-file-chip-name">' + window.solutionFile.name + '</div>' +
+                '<div class="xq-file-chip-size">' + sizeLabel + '</div>' +
+                '<button class="xq-file-chip-remove" id="solutionFileRemoveBtn">' +
+                '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>' +
+                '</button></div>';
+
+            document.getElementById('solutionFileRemoveBtn')?.addEventListener('click', function() {
+                window.solutionFile = null;
+                window.solutionFileUrl = null;
+                var solutionFileInput = document.getElementById('solutionFileInput');
+                if (solutionFileInput) solutionFileInput.value = '';
+                renderSolutionFileChip();
+            });
+        }
+
+        var toolIndex = 0;
+        var editingSolutionId = null;
+
+        function getUrlParams() {
+            var params = {};
+            var queryString = window.location.search.substring(1);
+            if (queryString) {
+                queryString.split('&').forEach(function(pair) {
+                    var parts = pair.split('=');
+                    params[decodeURIComponent(parts[0])] = decodeURIComponent(parts[1] || '');
+                });
+            }
+            return params;
+        }
+
+        function createToolGroup(index, tool) {
+            tool = tool || {};
+            return '<div class="tool-group" data-tool-index="' + index + '">' +
+                '<div class="tool-group-header">' +
+                '<span class="tool-group-title">工具 ' + (index + 1) + '</span>' +
+                '<button type="button" class="btn-remove-tool" onclick="removeTool(' + index + ')">' +
+                '<svg viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8" stroke="#ff5050" stroke-width="2" stroke-linecap="round"/></svg>' +
+                '</button>' +
+                '</div>' +
+                '<div class="form-row">' +
+                '<div class="form-group">' +
+                '<label class="form-label">名称</label>' +
+                '<input class="form-input tool-name" placeholder="请输入工具名称" value="' + (tool.name || '') + '" />' +
+                '</div>' +
+                '<div class="form-group">' +
+                '<label class="form-label">类型</label>' +
+                '<input class="form-input tool-type" placeholder="请输入工具类型" value="' + (tool.type || '') + '" />' +
+                '</div>' +
+                '</div>' +
+                '<div class="form-group">' +
+                '<label class="form-label">描述</label>' +
+                '<input class="form-input tool-desc" placeholder="请输入工具描述" value="' + (tool.desc || '') + '" />' +
+                '</div>' +
+                '<div class="form-group">' +
+                '<label class="form-label">下载地址</label>' +
+                '<input class="form-input tool-download" placeholder="请输入下载地址" value="' + (tool.downloadUrl || '') + '" />' +
+                '</div>' +
+                '</div>';
+        }
+
+        function addTool(tool) {
+            var container = document.getElementById('toolsContainer');
+            var div = document.createElement('div');
+            div.innerHTML = createToolGroup(toolIndex, tool);
+            container.appendChild(div.firstChild);
+            toolIndex++;
+        }
+
+        function removeTool(index) {
+            var group = document.querySelector('.tool-group[data-tool-index="' + index + '"]');
+            if (group) {
+                group.remove();
+            }
+        }
+
+        function getToolsData() {
+            var tools = [];
+            var groups = document.querySelectorAll('.tool-group');
+            groups.forEach(function(group, i) {
+                var name = group.querySelector('.tool-name').value.trim();
+                var type = group.querySelector('.tool-type').value.trim();
+                var desc = group.querySelector('.tool-desc').value.trim();
+                var downloadUrl = group.querySelector('.tool-download').value.trim();
+                if (name || type || desc || downloadUrl) {
+                    tools.push({
+                        id: i + 1,
+                        name: name,
+                        type: type,
+                        desc: desc,
+                        downloadUrl: downloadUrl
+                    });
+                }
+            });
+            return tools;
+        }
+
+        function fillFormWithSolution(solution) {
+            document.getElementById('solutionTitle').value = solution.title || '';
+            document.getElementById('solutionType').value = solution.tag || '';
+            document.getElementById('solutionOrg').value = solution.org || solution.companyName || '';
+            document.getElementById('solutionDesc').value = solution.desc || '';
+            document.getElementById('solutionContent').value = solution.content || '';
+
+            if (solution.tools && solution.tools.length > 0) {
+                solution.tools.forEach(function(tool) {
+                    addTool(tool);
+                });
+            }
+
+            // 编辑时显示文件信息
+            if (solution.fileUrl) {
+                window.solutionFile = { name: solution.fileName || '已上传文件', size: solution.fileSize || 0 };
+                window.solutionFileUrl = solution.fileUrl;
+                renderSolutionFileChip();
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            renderHeader('#headerMount', 2, '../', 120);
+
+            // 文件上传
+            var solutionFileInput = document.getElementById('solutionFileInput');
+            solutionFileInput?.addEventListener('change', function() {
+                if (solutionFileInput.files[0]) {
+                    handleSolutionFile(solutionFileInput.files[0]);
+                }
+            });
+
+            function handleSolutionFile(file) {
+                uploadFile(file, 'file').then(function(res) {
+                    window.solutionFile = file;
+                    window.solutionFileUrl = res.url;
+                    renderSolutionFileChip();
+                }).catch(function(e) {
+                    console.error('文件上传失败', e);
+                    alert('文件上传失败');
+                });
+            }
+
+            xqDB.open().catch(function(e) {
+                console.error('IndexedDB 初始化失败', e);
+            });
+
+            var urlParams = getUrlParams();
+            if (urlParams.id) {
+                editingSolutionId = urlParams.id;
+                document.getElementById('formTitle').textContent = '编辑解决方案';
+                document.getElementById('formSubtitle').textContent = '修改解决方案的信息，带 * 号为必填项。';
+                document.getElementById('submitBtn').textContent = '保存';
+
+                xqDB.getSolutionById(editingSolutionId).then(function(solution) {
+                    if (solution) {
+                        fillFormWithSolution(solution);
+                    }
+                }).catch(function(e) {
+                    console.error('获取解决方案失败', e);
+                });
+            }
+
+            document.getElementById('addToolBtn').addEventListener('click', function() {
+                addTool();
+            });
+
+            document.getElementById('submitBtn').addEventListener('click', function() {
+                var btn = document.getElementById('submitBtn');
+                if (btn.disabled) return;
+                btn.disabled = true;
+                btn.textContent = '保存中...';
+
+                var title = document.getElementById('solutionTitle').value.trim();
+                var type = document.getElementById('solutionType').value;
+                var org = document.getElementById('solutionOrg').value.trim();
+                var desc = document.getElementById('solutionDesc').value.trim();
+                var content = document.getElementById('solutionContent').value.trim();
+
+                if (!title) {
+                    btn.disabled = false;
+                    btn.textContent = '保存';
+                    alert('请输入标题');
+                    return;
+                }
+                if (!type) {
+                    btn.disabled = false;
+                    btn.textContent = '保存';
+                    alert('请选择类型');
+                    return;
+                }
+                if (!org) {
+                    btn.disabled = false;
+                    btn.textContent = '保存';
+                    alert('请输入发布单位');
+                    return;
+                }
+                if (!desc) {
+                    btn.disabled = false;
+                    btn.textContent = '保存';
+                    alert('请输入描述');
+                    return;
+                }
+
+                var tools = getToolsData();
+                var solutionData = {
+                    title: title,
+                    tag: type,
+                    name: title,
+                    org: org,
+                    companyName: org,
+                    desc: desc,
+                    content: content || desc,
+                    toolCount: tools.length + '个可信工具',
+                    tools: tools,
+                    fileUrl: window.solutionFileUrl || '',
+                    fileName: window.solutionFile ? window.solutionFile.name : '',
+                    fileSize: window.solutionFile ? window.solutionFile.size : 0
+                };
+
+                if (editingSolutionId) {
+                    xqDB.updateSolution(editingSolutionId, solutionData).then(function(updated) {
+                        alert('保存成功！');
+                        window.location.href = './index.html';
+                    }).catch(function(e) {
+                        console.error('保存失败', e);
+                        btn.disabled = false;
+                        btn.textContent = '保存';
+                        alert('保存失败，请重试');
+                    });
+                } else {
+                    xqDB.addSolution(solutionData, solutionList).then(function(newSolution) {
+                        alert('保存成功！');
+                        window.location.href = './index.html';
+                    }).catch(function(e) {
+                        console.error('保存失败', e);
+                        btn.disabled = false;
+                        btn.textContent = '保存';
+                        alert('保存失败，请重试');
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
