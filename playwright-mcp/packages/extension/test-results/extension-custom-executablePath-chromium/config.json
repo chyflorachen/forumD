@@ -1,0 +1,7 @@
+{
+  "browser": {
+    "launchOptions": {
+      "executablePath": "C:\\projects\\playwright-mcp\\packages\\extension\\test-results\\extension-custom-executablePath-chromium\\echo.sh"
+    }
+  }
+}
