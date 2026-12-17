@@ -1,0 +1,15 @@
+[32m2026-03-03 09:36:19[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m启动Playwright[0m
+[32m2026-03-03 09:36:24[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m启动浏览器: chromium, 无头模式: False[0m
+[32m2026-03-03 09:36:26[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m正在访问: https://testforgeplus.trustie.net/explore[0m
+[32m2026-03-03 09:36:31[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m访问成功: https://testforgeplus.trustie.net/explore[0m
+[32m2026-03-03 09:36:31[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m前置条件完成：已访问项目首页[0m
+[32m2026-03-03 09:36:31[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m点击登录按钮打开弹窗[0m
+[32m2026-03-03 09:36:31[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m通过text=登录找到并点击[0m
+[32m2026-03-03 09:38:01[0m | [33m[1mWARNING [0m | [36mcommon.logger[0m:[36mwarning[0m:[36m54[0m - [33m[1m元素等待超时: .ant-modal-content, .modal-content, [class*='modal'] (visible)[0m
+[32m2026-03-03 09:38:01[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m登录弹窗已打开[0m
+[32m2026-03-03 09:38:01[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m步骤1完成：已打开登录弹窗[0m
+[32m2026-03-03 09:38:31[0m | [31m[1mERROR   [0m | [36mcommon.logger[0m:[36merror[0m:[36m58[0m - [31m[1m输入失败: 弹窗用户名输入框, 错误: Timeout 30000ms exceeded.[0m
+[32m2026-03-03 09:38:32[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m截图成功: D:\autotest\package\auto_test_project\logs\screenshots\fill_failed_#username, input[name='username'], input[placeholder_='用户'], input[id='username']_1772501911.png[0m
+[32m2026-03-03 09:38:32[0m | [31m[1mERROR   [0m | [36mcommon.logger[0m:[36merror[0m:[36m58[0m - [31m[1m测试失败: test_popup_login_success[0m
+[32m2026-03-03 09:38:32[0m | [31m[1mERROR   [0m | [36mcommon.logger[0m:[36merror[0m:[36m58[0m - [31m[1m正在为失败的测试截图: failed_test_popup_login_success_1772501912[0m
+[32m2026-03-03 09:38:33[0m | [31m[1mERROR   [0m | [36mcommon.logger[0m:[36merror[0m:[36m58[0m - [31m[1m截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_popup_login_success_1772501912.png[0m

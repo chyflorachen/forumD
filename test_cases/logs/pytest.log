@@ -1,0 +1,2 @@
+2026-03-11 15:47:57 [   DEBUG] asyncio:__init__:634 - Using proactor: IocpProactor
+2026-03-11 15:48:00 [   DEBUG] asyncio:__init__:634 - Using proactor: IocpProactor

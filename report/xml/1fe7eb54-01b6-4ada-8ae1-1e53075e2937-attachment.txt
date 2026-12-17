@@ -1,0 +1,18 @@
+[32m2026-03-03 09:43:22[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m前置条件完成[0m
+[32m2026-03-03 09:43:22[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m打开登录页面: https://testforgeplus.trustie.net/login[0m
+[32m2026-03-03 09:43:22[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m正在访问: https://testforgeplus.trustie.net/login[0m
+[32m2026-03-03 09:43:28[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m访问成功: https://testforgeplus.trustie.net/login[0m
+[32m2026-03-03 09:43:58[0m | [31m[1mERROR   [0m | [36mcommon.logger[0m:[36merror[0m:[36m58[0m - [31m[1m输入失败: 空用户名, 错误: Timeout 30000ms exceeded.[0m
+[32m2026-03-03 09:43:58[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m截图成功: D:\autotest\package\auto_test_project\logs\screenshots\fill_failed_input[name='username'], input[id='username'], input[placeholder_='用户'], input[type='text']_1772502238.png[0m
+[32m2026-03-03 09:43:59[0m | [31m[1mERROR   [0m | [36mcommon.logger[0m:[36merror[0m:[36m58[0m - [31m[1m测试失败: test_login_empty_username[0m
+[32m2026-03-03 09:43:59[0m | [31m[1mERROR   [0m | [36mcommon.logger[0m:[36merror[0m:[36m58[0m - [31m[1m正在为失败的测试截图: failed_test_login_empty_username_1772502239[0m
+[32m2026-03-03 09:43:59[0m | [31m[1mERROR   [0m | [36mcommon.logger[0m:[36merror[0m:[36m58[0m - [31m[1m截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_login_empty_username_1772502239.png[0m
+[32m2026-03-03 09:44:01[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m前置条件完成[0m
+[32m2026-03-03 09:44:01[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m打开登录页面: https://testforgeplus.trustie.net/login[0m
+[32m2026-03-03 09:44:01[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m正在访问: https://testforgeplus.trustie.net/login[0m
+[32m2026-03-03 09:44:05[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m访问成功: https://testforgeplus.trustie.net/login[0m
+[32m2026-03-03 09:44:35[0m | [31m[1mERROR   [0m | [36mcommon.logger[0m:[36merror[0m:[36m58[0m - [31m[1m输入失败: 空用户名, 错误: Timeout 30000ms exceeded.[0m
+[32m2026-03-03 09:44:35[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m截图成功: D:\autotest\package\auto_test_project\logs\screenshots\fill_failed_input[name='username'], input[id='username'], input[placeholder_='用户'], input[type='text']_1772502275.png[0m
+[32m2026-03-03 09:44:36[0m | [31m[1mERROR   [0m | [36mcommon.logger[0m:[36merror[0m:[36m58[0m - [31m[1m测试失败: test_login_empty_username[0m
+[32m2026-03-03 09:44:36[0m | [31m[1mERROR   [0m | [36mcommon.logger[0m:[36merror[0m:[36m58[0m - [31m[1m正在为失败的测试截图: failed_test_login_empty_username_1772502276[0m
+[32m2026-03-03 09:44:36[0m | [31m[1mERROR   [0m | [36mcommon.logger[0m:[36merror[0m:[36m58[0m - [31m[1m截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_login_empty_username_1772502276.png[0m

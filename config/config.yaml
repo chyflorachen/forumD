@@ -1,0 +1,69 @@
+# 配置文件
+# 环境配置
+env:
+  # 基础URL
+  base_url: "https://testforgeplus.trustie.net"
+  # 超时时间（毫秒），用于兼容网络慢的情况
+  timeout: 30000
+  # 是否无头模式运行
+  headless: false
+  # 等待元素加载的时间（秒）
+  wait_element_timeout: 10
+  # 重试次数
+  retry_times: 2
+
+# 用户账号配置
+user:
+  # 有效的测试账号
+  valid_user: "autotest"
+  valid_password: "12345678"
+  # 用于测试密码错误场景的账号
+  test_user: "floratest1"
+  test_password: "12345679"
+
+# 钉钉通知配置
+dingtalk:
+  # 是否启用钉钉通知
+  is_enable: true
+  # 钉钉机器人WebHook地址的access_token
+  token: "your_dingtalk_token_here"
+  # 钉钉机器人secret（加签用，可选）
+  secret: ""
+  # 通知的at手机号（可选）
+  at_mobiles: []
+
+# 浏览器配置
+browser:
+  # 视口大小
+  viewport:
+    width: 1920
+    height: 1080
+  # 是否录制视频（失败时）
+  video: false
+  # 是否捕获截图（失败时）
+  screenshot: true
+
+# Allure配置
+allure:
+  # Allure命令路径
+  # Windows示例: "D:\\allure-2.25.0\\allure.bat"
+  # macOS/Linux示例: "/usr/local/bin/allure" 或 "/home/user/allure/bin/allure"
+  # 也可以只写命令名 "allure"，系统会自动在PATH中查找
+  command: "auto_test_project/lib/allure-2.22.0/bin"
+  # Allure报告配置
+  report:
+    # XML结果集目录
+    result_dir: "./report/xml"
+    # HTML报告目录
+    html_dir: "./report/html"
+
+# 日志配置
+log:
+  # 日志级别
+  level: "INFO"
+  # 日志目录
+  dir: "./logs"
+  # 日志文件轮转大小（MB）
+  rotation: "10 MB"
+  # 日志保留天数
+  retention: "7 days"

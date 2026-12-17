@@ -1,0 +1,10 @@
+[32m2026-03-03 09:40:42[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m前置条件完成：准备访问登录页面[0m
+[32m2026-03-03 09:40:42[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m正在访问: https://testforgeplus.trustie.net[0m
+[32m2026-03-03 09:40:46[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m访问成功: https://testforgeplus.trustie.net[0m
+[32m2026-03-03 09:40:48[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m点击成功: 登录按钮[0m
+[32m2026-03-03 09:40:50[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m步骤1完成：已进入登录页面[0m
+[32m2026-03-03 09:41:20[0m | [31m[1mERROR   [0m | [36mcommon.logger[0m:[36merror[0m:[36m58[0m - [31m[1m输入失败: 登录页面用户名输入框, 错误: Timeout 30000ms exceeded.[0m
+[32m2026-03-03 09:41:21[0m | [1mINFO    [0m | [36mcommon.logger[0m:[36minfo[0m:[36m46[0m - [1m截图成功: D:\autotest\package\auto_test_project\logs\screenshots\fill_failed_input[name='username'], input[id='username'], input[placeholder_='用户'], input[type='text']_1772502080.png[0m
+[32m2026-03-03 09:41:21[0m | [31m[1mERROR   [0m | [36mcommon.logger[0m:[36merror[0m:[36m58[0m - [31m[1m测试失败: test_page_login_success[0m
+[32m2026-03-03 09:41:21[0m | [31m[1mERROR   [0m | [36mcommon.logger[0m:[36merror[0m:[36m58[0m - [31m[1m正在为失败的测试截图: failed_test_page_login_success_1772502081[0m
+[32m2026-03-03 09:41:22[0m | [31m[1mERROR   [0m | [36mcommon.logger[0m:[36merror[0m:[36m58[0m - [31m[1m截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_page_login_success_1772502081.png[0m

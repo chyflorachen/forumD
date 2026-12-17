@@ -1,0 +1,84 @@
+2026-03-03 09:01:21.322 | INFO     | common.logger:info:46 - ==================================================
+2026-03-03 09:01:21.322 | INFO     | common.logger:info:46 - 开始执行UI自动化测试
+2026-03-03 09:01:21.322 | INFO     | common.logger:info:46 - ==================================================
+2026-03-03 09:01:21.393 | INFO     | common.logger:info:46 - 启动Playwright
+2026-03-03 09:01:21.840 | INFO     | common.logger:info:46 - 启动浏览器: chromium, 无头模式: False
+2026-03-03 09:01:22.739 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/explore
+2026-03-03 09:01:29.225 | ERROR    | common.logger:error:58 - 访问失败: https://testforgeplus.trustie.net/explore, 错误: net::ERR_CONNECTION_CLOSED at https://testforgeplus.trustie.net/explore
+2026-03-03 09:01:29.570 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\goto_failed_1772499689.png
+2026-03-03 09:01:31.992 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/explore
+2026-03-03 09:01:38.024 | ERROR    | common.logger:error:58 - 访问失败: https://testforgeplus.trustie.net/explore, 错误: net::ERR_CONNECTION_CLOSED at https://testforgeplus.trustie.net/explore
+2026-03-03 09:01:38.349 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\goto_failed_1772499698.png
+2026-03-03 09:01:38.792 | INFO     | common.logger:info:46 - 前置条件完成：准备访问登录页面
+2026-03-03 09:01:38.793 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net
+2026-03-03 09:01:43.918 | ERROR    | common.logger:error:58 - 访问失败: https://testforgeplus.trustie.net, 错误: net::ERR_CONNECTION_CLOSED at https://testforgeplus.trustie.net/
+2026-03-03 09:01:44.230 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\goto_failed_1772499703.png
+2026-03-03 09:01:44.415 | ERROR    | common.logger:error:58 - 测试失败: test_page_login_success
+2026-03-03 09:01:44.415 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_page_login_success_1772499704
+2026-03-03 09:01:44.604 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_page_login_success_1772499704.png
+2026-03-03 09:01:46.831 | INFO     | common.logger:info:46 - 前置条件完成：准备访问登录页面
+2026-03-03 09:01:46.833 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net
+2026-03-03 09:01:52.806 | ERROR    | common.logger:error:58 - 访问失败: https://testforgeplus.trustie.net, 错误: net::ERR_CONNECTION_CLOSED at https://testforgeplus.trustie.net/
+2026-03-03 09:01:53.133 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\goto_failed_1772499712.png
+2026-03-03 09:01:53.305 | ERROR    | common.logger:error:58 - 测试失败: test_page_login_success
+2026-03-03 09:01:53.306 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_page_login_success_1772499713
+2026-03-03 09:01:53.499 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_page_login_success_1772499713.png
+2026-03-03 09:01:53.761 | INFO     | common.logger:info:46 - 前置条件完成：准备访问登录页面
+2026-03-03 09:01:53.764 | INFO     | common.logger:info:46 - 打开登录页面: https://testforgeplus.trustie.net/login
+2026-03-03 09:01:53.766 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/login
+2026-03-03 09:01:59.228 | ERROR    | common.logger:error:58 - 访问失败: https://testforgeplus.trustie.net/login, 错误: net::ERR_CONNECTION_CLOSED at https://testforgeplus.trustie.net/login
+2026-03-03 09:01:59.554 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\goto_failed_1772499719.png
+2026-03-03 09:01:59.729 | ERROR    | common.logger:error:58 - 测试失败: test_page_login_wrong_password
+2026-03-03 09:01:59.729 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_page_login_wrong_password_1772499719
+2026-03-03 09:01:59.910 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_page_login_wrong_password_1772499719.png
+2026-03-03 09:02:02.137 | INFO     | common.logger:info:46 - 前置条件完成：准备访问登录页面
+2026-03-03 09:02:02.142 | INFO     | common.logger:info:46 - 打开登录页面: https://testforgeplus.trustie.net/login
+2026-03-03 09:02:02.142 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/login
+2026-03-03 09:02:08.612 | ERROR    | common.logger:error:58 - 访问失败: https://testforgeplus.trustie.net/login, 错误: net::ERR_CONNECTION_CLOSED at https://testforgeplus.trustie.net/login
+2026-03-03 09:02:08.932 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\goto_failed_1772499728.png
+2026-03-03 09:02:09.114 | ERROR    | common.logger:error:58 - 测试失败: test_page_login_wrong_password
+2026-03-03 09:02:09.115 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_page_login_wrong_password_1772499729
+2026-03-03 09:02:09.338 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_page_login_wrong_password_1772499729.png
+2026-03-03 09:02:09.602 | INFO     | common.logger:info:46 - 前置条件完成
+2026-03-03 09:02:09.604 | INFO     | common.logger:info:46 - 打开登录页面: https://testforgeplus.trustie.net/login
+2026-03-03 09:02:09.604 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/login
+2026-03-03 09:02:16.047 | ERROR    | common.logger:error:58 - 访问失败: https://testforgeplus.trustie.net/login, 错误: net::ERR_CONNECTION_CLOSED at https://testforgeplus.trustie.net/login
+2026-03-03 09:02:16.359 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\goto_failed_1772499736.png
+2026-03-03 09:02:16.540 | ERROR    | common.logger:error:58 - 测试失败: test_login_empty_username
+2026-03-03 09:02:16.541 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_login_empty_username_1772499736
+2026-03-03 09:02:16.732 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_login_empty_username_1772499736.png
+2026-03-03 09:02:18.965 | INFO     | common.logger:info:46 - 前置条件完成
+2026-03-03 09:02:18.965 | INFO     | common.logger:info:46 - 打开登录页面: https://testforgeplus.trustie.net/login
+2026-03-03 09:02:18.965 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/login
+2026-03-03 09:02:25.209 | ERROR    | common.logger:error:58 - 访问失败: https://testforgeplus.trustie.net/login, 错误: net::ERR_CONNECTION_CLOSED at https://testforgeplus.trustie.net/login
+2026-03-03 09:02:25.525 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\goto_failed_1772499745.png
+2026-03-03 09:02:25.703 | ERROR    | common.logger:error:58 - 测试失败: test_login_empty_username
+2026-03-03 09:02:25.703 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_login_empty_username_1772499745
+2026-03-03 09:02:25.896 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_login_empty_username_1772499745.png
+2026-03-03 09:02:26.154 | INFO     | common.logger:info:46 - 前置条件完成
+2026-03-03 09:02:26.156 | INFO     | common.logger:info:46 - 打开登录页面: https://testforgeplus.trustie.net/login
+2026-03-03 09:02:26.158 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/login
+2026-03-03 09:02:33.168 | ERROR    | common.logger:error:58 - 访问失败: https://testforgeplus.trustie.net/login, 错误: net::ERR_CONNECTION_CLOSED at https://testforgeplus.trustie.net/login
+2026-03-03 09:02:33.476 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\goto_failed_1772499753.png
+2026-03-03 09:02:33.647 | ERROR    | common.logger:error:58 - 测试失败: test_login_empty_password
+2026-03-03 09:02:33.647 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_login_empty_password_1772499753
+2026-03-03 09:02:33.844 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_login_empty_password_1772499753.png
+2026-03-03 09:02:36.068 | INFO     | common.logger:info:46 - 前置条件完成
+2026-03-03 09:02:36.071 | INFO     | common.logger:info:46 - 打开登录页面: https://testforgeplus.trustie.net/login
+2026-03-03 09:02:36.075 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/login
+2026-03-03 09:02:41.393 | ERROR    | common.logger:error:58 - 访问失败: https://testforgeplus.trustie.net/login, 错误: net::ERR_CONNECTION_CLOSED at https://testforgeplus.trustie.net/login
+2026-03-03 09:02:41.728 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\goto_failed_1772499761.png
+2026-03-03 09:02:41.931 | ERROR    | common.logger:error:58 - 测试失败: test_login_empty_password
+2026-03-03 09:02:41.932 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_login_empty_password_1772499761
+2026-03-03 09:02:42.124 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_login_empty_password_1772499761.png
+2026-03-03 09:02:42.367 | INFO     | common.logger:info:46 - 浏览器已关闭
+2026-03-03 09:02:42.380 | INFO     | common.logger:info:46 - 关闭Playwright
+2026-03-03 09:02:42.384 | INFO     | common.logger:info:46 - ==================================================
+2026-03-03 09:02:42.385 | INFO     | common.logger:info:46 - UI自动化测试执行完成
+2026-03-03 09:02:42.385 | INFO     | common.logger:info:46 - 总计: 8 个用例
+2026-03-03 09:02:42.385 | INFO     | common.logger:info:46 - 通过: 0 个
+2026-03-03 09:02:42.385 | INFO     | common.logger:info:46 - 失败: 8 个
+2026-03-03 09:02:42.385 | INFO     | common.logger:info:46 - 跳过: 0 个
+2026-03-03 09:02:42.385 | INFO     | common.logger:info:46 - 耗时: 1分21.06秒
+2026-03-03 09:02:42.385 | INFO     | common.logger:info:46 - ==================================================
+2026-03-03 09:02:42.385 | ERROR    | common.logger:error:58 - 钉钉通知发送失败: not enough values to unpack (expected 2, got 0)

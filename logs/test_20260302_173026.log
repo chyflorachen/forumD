@@ -1,0 +1,104 @@
+2026-03-02 17:30:27.175 | INFO     | common.logger:info:46 - ==================================================
+2026-03-02 17:30:27.175 | INFO     | common.logger:info:46 - 开始执行UI自动化测试
+2026-03-02 17:30:27.180 | INFO     | common.logger:info:46 - ==================================================
+2026-03-02 17:30:27.235 | INFO     | common.logger:info:46 - 启动Playwright
+2026-03-02 17:30:27.710 | INFO     | common.logger:info:46 - 启动浏览器: chromium, 无头模式: True
+2026-03-02 17:30:29.027 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/explore
+2026-03-02 17:30:32.203 | INFO     | common.logger:info:46 - 访问成功: https://testforgeplus.trustie.net/explore
+2026-03-02 17:30:32.203 | INFO     | common.logger:info:46 - 前置条件完成：已访问项目首页
+2026-03-02 17:30:32.208 | INFO     | common.logger:info:46 - 点击登录按钮打开弹窗
+2026-03-02 17:30:34.331 | INFO     | common.logger:info:46 - 通过text=登录找到并点击
+2026-03-02 17:32:04.373 | WARNING  | common.logger:warning:54 - 元素等待超时: .ant-modal-content, .modal-content, [class*='modal'] (visible)
+2026-03-02 17:32:04.373 | INFO     | common.logger:info:46 - 登录弹窗已打开
+2026-03-02 17:32:04.373 | INFO     | common.logger:info:46 - 步骤1完成：已打开登录弹窗
+2026-03-02 17:32:34.391 | ERROR    | common.logger:error:58 - 输入失败: 弹窗用户名输入框, 错误: Timeout 30000ms exceeded.
+2026-03-02 17:32:35.684 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\fill_failed_#username, input[name='username'], input[placeholder_='用户'], input[id='username']_1772443954.png
+2026-03-02 17:32:35.998 | ERROR    | common.logger:error:58 - 测试失败: test_popup_login_success
+2026-03-02 17:32:35.998 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_popup_login_success_1772443955
+2026-03-02 17:32:37.117 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_popup_login_success_1772443955.png
+2026-03-02 17:32:39.526 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/explore
+2026-03-02 17:32:44.206 | INFO     | common.logger:info:46 - 访问成功: https://testforgeplus.trustie.net/explore
+2026-03-02 17:32:44.207 | INFO     | common.logger:info:46 - 前置条件完成：已访问项目首页
+2026-03-02 17:32:44.209 | INFO     | common.logger:info:46 - 点击登录按钮打开弹窗
+2026-03-02 17:32:45.536 | INFO     | common.logger:info:46 - 通过text=登录找到并点击
+2026-03-02 18:44:48.784 | WARNING  | common.logger:warning:54 - 元素等待超时: .ant-modal-content, .modal-content, [class*='modal'] (visible)
+2026-03-02 18:44:48.784 | INFO     | common.logger:info:46 - 登录弹窗已打开
+2026-03-02 18:44:48.784 | INFO     | common.logger:info:46 - 步骤1完成：已打开登录弹窗
+2026-03-02 18:45:18.811 | ERROR    | common.logger:error:58 - 输入失败: 弹窗用户名输入框, 错误: Timeout 30000ms exceeded.
+2026-03-02 18:45:20.081 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\fill_failed_#username, input[name='username'], input[placeholder_='用户'], input[id='username']_1772448318.png
+2026-03-02 18:45:20.376 | ERROR    | common.logger:error:58 - 测试失败: test_popup_login_success
+2026-03-02 18:45:20.376 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_popup_login_success_1772448320
+2026-03-02 18:45:21.659 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_popup_login_success_1772448320.png
+2026-03-02 18:45:23.405 | INFO     | common.logger:info:46 - 前置条件完成：准备访问登录页面
+2026-03-02 18:45:23.410 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net
+2026-03-02 18:45:23.586 | ERROR    | common.logger:error:58 - 访问失败: https://testforgeplus.trustie.net, 错误: net::ERR_NAME_NOT_RESOLVED at https://testforgeplus.trustie.net/
+2026-03-02 18:45:24.604 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\goto_failed_1772448323.png
+2026-03-02 18:45:25.033 | ERROR    | common.logger:error:58 - 测试失败: test_page_login_success
+2026-03-02 18:45:25.033 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_page_login_success_1772448325
+2026-03-02 18:45:25.308 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_page_login_success_1772448325.png
+2026-03-02 18:45:27.534 | INFO     | common.logger:info:46 - 前置条件完成：准备访问登录页面
+2026-03-02 18:45:27.534 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net
+2026-03-02 18:45:27.559 | ERROR    | common.logger:error:58 - 访问失败: https://testforgeplus.trustie.net, 错误: net::ERR_NAME_NOT_RESOLVED at https://testforgeplus.trustie.net/
+2026-03-02 18:45:27.894 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\goto_failed_1772448327.png
+2026-03-02 18:45:28.114 | ERROR    | common.logger:error:58 - 测试失败: test_page_login_success
+2026-03-02 18:45:28.114 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_page_login_success_1772448328
+2026-03-02 18:45:28.362 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_page_login_success_1772448328.png
+2026-03-02 18:45:28.672 | INFO     | common.logger:info:46 - 前置条件完成：准备访问登录页面
+2026-03-02 18:45:28.677 | INFO     | common.logger:info:46 - 打开登录页面: https://testforgeplus.trustie.net/login
+2026-03-02 18:45:28.677 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/login
+2026-03-02 18:45:28.702 | ERROR    | common.logger:error:58 - 访问失败: https://testforgeplus.trustie.net/login, 错误: net::ERR_NAME_NOT_RESOLVED at https://testforgeplus.trustie.net/login
+2026-03-02 18:45:29.057 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\goto_failed_1772448328.png
+2026-03-02 18:45:29.297 | ERROR    | common.logger:error:58 - 测试失败: test_page_login_wrong_password
+2026-03-02 18:45:29.297 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_page_login_wrong_password_1772448329
+2026-03-02 18:45:29.552 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_page_login_wrong_password_1772448329.png
+2026-03-02 18:45:31.791 | INFO     | common.logger:info:46 - 前置条件完成：准备访问登录页面
+2026-03-02 18:45:31.796 | INFO     | common.logger:info:46 - 打开登录页面: https://testforgeplus.trustie.net/login
+2026-03-02 18:45:31.796 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/login
+2026-03-02 18:45:31.821 | ERROR    | common.logger:error:58 - 访问失败: https://testforgeplus.trustie.net/login, 错误: net::ERR_NAME_NOT_RESOLVED at https://testforgeplus.trustie.net/login
+2026-03-02 18:45:32.127 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\goto_failed_1772448331.png
+2026-03-02 18:45:32.338 | ERROR    | common.logger:error:58 - 测试失败: test_page_login_wrong_password
+2026-03-02 18:45:32.338 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_page_login_wrong_password_1772448332
+2026-03-02 18:45:32.567 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_page_login_wrong_password_1772448332.png
+2026-03-02 18:45:32.793 | INFO     | common.logger:info:46 - 前置条件完成
+2026-03-02 18:45:32.797 | INFO     | common.logger:info:46 - 打开登录页面: https://testforgeplus.trustie.net/login
+2026-03-02 18:45:32.797 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/login
+2026-03-02 18:45:32.817 | ERROR    | common.logger:error:58 - 访问失败: https://testforgeplus.trustie.net/login, 错误: net::ERR_NAME_NOT_RESOLVED at https://testforgeplus.trustie.net/login
+2026-03-02 18:45:33.192 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\goto_failed_1772448332.png
+2026-03-02 18:45:33.423 | ERROR    | common.logger:error:58 - 测试失败: test_login_empty_username
+2026-03-02 18:45:33.423 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_login_empty_username_1772448333
+2026-03-02 18:45:33.660 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_login_empty_username_1772448333.png
+2026-03-02 18:45:35.890 | INFO     | common.logger:info:46 - 前置条件完成
+2026-03-02 18:45:35.895 | INFO     | common.logger:info:46 - 打开登录页面: https://testforgeplus.trustie.net/login
+2026-03-02 18:45:35.895 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/login
+2026-03-02 18:45:35.915 | ERROR    | common.logger:error:58 - 访问失败: https://testforgeplus.trustie.net/login, 错误: net::ERR_NAME_NOT_RESOLVED at https://testforgeplus.trustie.net/login
+2026-03-02 18:45:36.246 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\goto_failed_1772448335.png
+2026-03-02 18:45:36.831 | ERROR    | common.logger:error:58 - 测试失败: test_login_empty_username
+2026-03-02 18:45:36.833 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_login_empty_username_1772448336
+2026-03-02 18:45:37.427 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_login_empty_username_1772448336.png
+2026-03-02 18:45:38.274 | INFO     | common.logger:info:46 - 前置条件完成
+2026-03-02 18:45:38.279 | INFO     | common.logger:info:46 - 打开登录页面: https://testforgeplus.trustie.net/login
+2026-03-02 18:45:38.279 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/login
+2026-03-02 18:45:38.391 | ERROR    | common.logger:error:58 - 访问失败: https://testforgeplus.trustie.net/login, 错误: net::ERR_NAME_NOT_RESOLVED at https://testforgeplus.trustie.net/login
+2026-03-02 18:45:39.104 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\goto_failed_1772448338.png
+2026-03-02 18:45:39.843 | ERROR    | common.logger:error:58 - 测试失败: test_login_empty_password
+2026-03-02 18:45:39.843 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_login_empty_password_1772448339
+2026-03-02 18:45:40.179 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_login_empty_password_1772448339.png
+2026-03-02 18:45:42.453 | INFO     | common.logger:info:46 - 前置条件完成
+2026-03-02 18:45:42.453 | INFO     | common.logger:info:46 - 打开登录页面: https://testforgeplus.trustie.net/login
+2026-03-02 18:45:42.453 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/login
+2026-03-02 18:45:42.488 | ERROR    | common.logger:error:58 - 访问失败: https://testforgeplus.trustie.net/login, 错误: net::ERR_NAME_NOT_RESOLVED at https://testforgeplus.trustie.net/login
+2026-03-02 18:45:42.958 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\goto_failed_1772448342.png
+2026-03-02 18:45:43.313 | ERROR    | common.logger:error:58 - 测试失败: test_login_empty_password
+2026-03-02 18:45:43.313 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_login_empty_password_1772448343
+2026-03-02 18:45:43.563 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_login_empty_password_1772448343.png
+2026-03-02 18:45:43.737 | INFO     | common.logger:info:46 - 浏览器已关闭
+2026-03-02 18:45:43.767 | INFO     | common.logger:info:46 - 关闭Playwright
+2026-03-02 18:45:43.782 | INFO     | common.logger:info:46 - ==================================================
+2026-03-02 18:45:43.782 | INFO     | common.logger:info:46 - UI自动化测试执行完成
+2026-03-02 18:45:43.782 | INFO     | common.logger:info:46 - 总计: 10 个用例
+2026-03-02 18:45:43.782 | INFO     | common.logger:info:46 - 通过: 0 个
+2026-03-02 18:45:43.782 | INFO     | common.logger:info:46 - 失败: 10 个
+2026-03-02 18:45:43.782 | INFO     | common.logger:info:46 - 跳过: 0 个
+2026-03-02 18:45:43.787 | INFO     | common.logger:info:46 - 耗时: 1小时15分16.61秒
+2026-03-02 18:45:43.787 | INFO     | common.logger:info:46 - ==================================================
+2026-03-02 18:45:43.787 | ERROR    | common.logger:error:58 - 钉钉通知发送失败: not enough values to unpack (expected 2, got 0)

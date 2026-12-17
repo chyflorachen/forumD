@@ -1,0 +1,98 @@
+2026-03-02 16:46:57.436 | INFO     | common.logger:info:46 - ==================================================
+2026-03-02 16:46:57.436 | INFO     | common.logger:info:46 - 开始执行UI自动化测试
+2026-03-02 16:46:57.436 | INFO     | common.logger:info:46 - ==================================================
+2026-03-02 16:46:57.486 | INFO     | common.logger:info:46 - 启动Playwright
+2026-03-02 16:46:57.906 | INFO     | common.logger:info:46 - 启动浏览器: chromium, 无头模式: False
+2026-03-02 16:47:00.016 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/explore
+2026-03-02 16:47:05.032 | INFO     | common.logger:info:46 - 访问成功: https://testforgeplus.trustie.net/explore
+2026-03-02 16:47:05.032 | INFO     | common.logger:info:46 - 前置条件完成：已访问项目首页
+2026-03-02 16:47:05.039 | INFO     | common.logger:info:46 - 点击登录按钮打开弹窗
+2026-03-02 16:47:35.048 | ERROR    | common.logger:error:58 - 点击超时: 登录按钮
+2026-03-02 16:47:35.809 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\click_timeout_button_has-text('登录')_1772441255.png
+2026-03-02 16:47:36.025 | ERROR    | common.logger:error:58 - 测试失败: test_popup_login_success
+2026-03-02 16:47:36.025 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_popup_login_success_1772441256
+2026-03-02 16:47:36.683 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_popup_login_success_1772441256.png
+2026-03-02 16:47:39.042 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/explore
+2026-03-02 16:47:43.995 | INFO     | common.logger:info:46 - 访问成功: https://testforgeplus.trustie.net/explore
+2026-03-02 16:47:43.996 | INFO     | common.logger:info:46 - 前置条件完成：已访问项目首页
+2026-03-02 16:47:43.998 | INFO     | common.logger:info:46 - 点击登录按钮打开弹窗
+2026-03-02 16:48:14.018 | ERROR    | common.logger:error:58 - 点击超时: 登录按钮
+2026-03-02 16:48:14.832 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\click_timeout_button_has-text('登录')_1772441294.png
+2026-03-02 16:48:15.086 | ERROR    | common.logger:error:58 - 测试失败: test_popup_login_success
+2026-03-02 16:48:15.086 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_popup_login_success_1772441295
+2026-03-02 16:48:15.771 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_popup_login_success_1772441295.png
+2026-03-02 16:48:16.071 | INFO     | common.logger:info:46 - 前置条件完成：准备访问登录页面
+2026-03-02 16:48:16.072 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net
+2026-03-02 16:48:21.935 | INFO     | common.logger:info:46 - 访问成功: https://testforgeplus.trustie.net
+2026-03-02 16:48:51.956 | ERROR    | common.logger:error:58 - 点击超时: 登录按钮
+2026-03-02 16:48:54.646 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\click_timeout_button_has-text('登录')_1772441331.png
+2026-03-02 16:48:54.832 | ERROR    | common.logger:error:58 - 测试失败: test_page_login_success
+2026-03-02 16:48:54.833 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_page_login_success_1772441334
+2026-03-02 16:48:57.212 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_page_login_success_1772441334.png
+2026-03-02 16:48:59.505 | INFO     | common.logger:info:46 - 前置条件完成：准备访问登录页面
+2026-03-02 16:48:59.508 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net
+2026-03-02 16:49:04.231 | INFO     | common.logger:info:46 - 访问成功: https://testforgeplus.trustie.net
+2026-03-02 16:49:34.260 | ERROR    | common.logger:error:58 - 点击超时: 登录按钮
+2026-03-02 16:49:36.807 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\click_timeout_button_has-text('登录')_1772441374.png
+2026-03-02 16:49:36.984 | ERROR    | common.logger:error:58 - 测试失败: test_page_login_success
+2026-03-02 16:49:36.984 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_page_login_success_1772441376
+2026-03-02 16:49:39.163 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_page_login_success_1772441376.png
+2026-03-02 16:49:39.464 | INFO     | common.logger:info:46 - 前置条件完成：准备访问登录页面
+2026-03-02 16:49:39.466 | INFO     | common.logger:info:46 - 打开登录页面: https://testforgeplus.trustie.net/login
+2026-03-02 16:49:39.467 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/login
+2026-03-02 16:49:44.258 | INFO     | common.logger:info:46 - 访问成功: https://testforgeplus.trustie.net/login
+2026-03-02 16:49:44.258 | INFO     | common.logger:info:46 - 步骤1完成：已访问登录页面
+2026-03-02 16:49:44.259 | INFO     | common.logger:info:46 - 第1次尝试登录
+2026-03-02 16:49:44.878 | INFO     | common.logger:info:46 - 输入成功: 用户名输入框 = floratest1
+2026-03-02 16:49:44.958 | INFO     | common.logger:info:46 - 输入成功: 密码输入框 = 12345679
+2026-03-02 16:49:45.146 | INFO     | common.logger:info:46 - 点击成功: 登录按钮
+2026-03-02 16:50:01.243 | WARNING  | common.logger:warning:54 - 元素等待超时: .ant-message-error, .el-message--error, [class*='error'], .ant-form-item-explain-error (visible)
+2026-03-02 16:50:31.257 | ERROR    | common.logger:error:58 - 获取文本失败: 密码错误提示, 错误: Timeout 30000ms exceeded.
+2026-03-02 16:50:31.792 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\get_text_failed_.ant-message-error, .el-message--error, [class_='error'], .ant-form-item-explain-error_1772441431.png
+2026-03-02 16:50:31.988 | ERROR    | common.logger:error:58 - 测试失败: test_page_login_wrong_password
+2026-03-02 16:50:31.989 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_page_login_wrong_password_1772441431
+2026-03-02 16:50:32.535 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_page_login_wrong_password_1772441431.png
+2026-03-02 16:50:34.841 | INFO     | common.logger:info:46 - 前置条件完成：准备访问登录页面
+2026-03-02 16:50:34.847 | INFO     | common.logger:info:46 - 打开登录页面: https://testforgeplus.trustie.net/login
+2026-03-02 16:50:34.849 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/login
+2026-03-02 16:50:38.845 | INFO     | common.logger:info:46 - 访问成功: https://testforgeplus.trustie.net/login
+2026-03-02 16:50:38.846 | INFO     | common.logger:info:46 - 步骤1完成：已访问登录页面
+2026-03-02 16:50:38.846 | INFO     | common.logger:info:46 - 第1次尝试登录
+2026-03-02 16:50:40.964 | INFO     | common.logger:info:46 - 输入成功: 用户名输入框 = floratest1
+2026-03-02 16:50:41.101 | INFO     | common.logger:info:46 - 输入成功: 密码输入框 = 12345679
+2026-03-02 16:50:41.220 | INFO     | common.logger:info:46 - 点击成功: 登录按钮
+2026-03-02 16:50:54.260 | WARNING  | common.logger:warning:54 - 元素等待超时: .ant-message-error, .el-message--error, [class*='error'], .ant-form-item-explain-error (visible)
+2026-03-02 16:51:24.278 | ERROR    | common.logger:error:58 - 获取文本失败: 密码错误提示, 错误: Timeout 30000ms exceeded.
+2026-03-02 16:51:24.824 | INFO     | common.logger:info:46 - 截图成功: D:\autotest\package\auto_test_project\logs\screenshots\get_text_failed_.ant-message-error, .el-message--error, [class_='error'], .ant-form-item-explain-error_1772441484.png
+2026-03-02 16:51:25.081 | ERROR    | common.logger:error:58 - 测试失败: test_page_login_wrong_password
+2026-03-02 16:51:25.082 | ERROR    | common.logger:error:58 - 正在为失败的测试截图: failed_test_page_login_wrong_password_1772441485
+2026-03-02 16:51:25.570 | ERROR    | common.logger:error:58 - 截图已保存: D:\autotest\package\auto_test_project\logs\screenshots\failed_test_page_login_wrong_password_1772441485.png
+2026-03-02 16:51:25.845 | INFO     | common.logger:info:46 - 前置条件完成
+2026-03-02 16:51:25.850 | INFO     | common.logger:info:46 - 打开登录页面: https://testforgeplus.trustie.net/login
+2026-03-02 16:51:25.853 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/login
+2026-03-02 16:51:30.013 | INFO     | common.logger:info:46 - 访问成功: https://testforgeplus.trustie.net/login
+2026-03-02 16:51:30.662 | INFO     | common.logger:info:46 - 输入成功: 空用户名 = 
+2026-03-02 16:51:30.854 | INFO     | common.logger:info:46 - 输入成功: 密码 = 123456
+2026-03-02 16:51:31.024 | INFO     | common.logger:info:46 - 点击成功: 登录按钮
+2026-03-02 16:51:32.604 | INFO     | common.logger:info:46 - 空用户名登录测试完成
+2026-03-02 16:51:32.604 | INFO     | common.logger:info:46 - 测试通过: test_login_empty_username
+2026-03-02 16:51:32.970 | INFO     | common.logger:info:46 - 前置条件完成
+2026-03-02 16:51:32.972 | INFO     | common.logger:info:46 - 打开登录页面: https://testforgeplus.trustie.net/login
+2026-03-02 16:51:32.973 | INFO     | common.logger:info:46 - 正在访问: https://testforgeplus.trustie.net/login
+2026-03-02 16:51:39.489 | INFO     | common.logger:info:46 - 访问成功: https://testforgeplus.trustie.net/login
+2026-03-02 16:51:39.596 | INFO     | common.logger:info:46 - 输入成功: 用户名 = autotest
+2026-03-02 16:51:39.670 | INFO     | common.logger:info:46 - 输入成功: 空密码 = 
+2026-03-02 16:51:39.765 | INFO     | common.logger:info:46 - 点击成功: 登录按钮
+2026-03-02 16:51:39.776 | INFO     | common.logger:info:46 - 空密码登录测试完成
+2026-03-02 16:51:39.778 | INFO     | common.logger:info:46 - 测试通过: test_login_empty_password
+2026-03-02 16:51:40.081 | INFO     | common.logger:info:46 - 浏览器已关闭
+2026-03-02 16:51:40.096 | INFO     | common.logger:info:46 - 关闭Playwright
+2026-03-02 16:51:40.105 | INFO     | common.logger:info:46 - ==================================================
+2026-03-02 16:51:40.105 | INFO     | common.logger:info:46 - UI自动化测试执行完成
+2026-03-02 16:51:40.106 | INFO     | common.logger:info:46 - 总计: 8 个用例
+2026-03-02 16:51:40.106 | INFO     | common.logger:info:46 - 通过: 2 个
+2026-03-02 16:51:40.106 | INFO     | common.logger:info:46 - 失败: 6 个
+2026-03-02 16:51:40.107 | INFO     | common.logger:info:46 - 跳过: 0 个
+2026-03-02 16:51:40.108 | INFO     | common.logger:info:46 - 耗时: 4分42.67秒
+2026-03-02 16:51:40.108 | INFO     | common.logger:info:46 - ==================================================
+2026-03-02 16:51:40.109 | ERROR    | common.logger:error:58 - 钉钉通知发送失败: not enough values to unpack (expected 2, got 0)

@@ -1,0 +1,14 @@
+2026-03-11 15:47:57.803 | INFO     | common.logger:info:46 - ==================================================
+2026-03-11 15:47:57.804 | INFO     | common.logger:info:46 - 开始执行UI自动化测试
+2026-03-11 15:47:57.804 | INFO     | common.logger:info:46 - ==================================================
+2026-03-11 15:47:58.092 | ERROR    | common.logger:error:58 - 测试失败: test_login
+2026-03-11 15:48:00.352 | ERROR    | common.logger:error:58 - 测试失败: test_login
+2026-03-11 15:48:00.362 | INFO     | common.logger:info:46 - ==================================================
+2026-03-11 15:48:00.362 | INFO     | common.logger:info:46 - UI自动化测试执行完成
+2026-03-11 15:48:00.362 | INFO     | common.logger:info:46 - 总计: 2 个用例
+2026-03-11 15:48:00.363 | INFO     | common.logger:info:46 - 通过: 0 个
+2026-03-11 15:48:00.363 | INFO     | common.logger:info:46 - 失败: 2 个
+2026-03-11 15:48:00.363 | INFO     | common.logger:info:46 - 跳过: 0 个
+2026-03-11 15:48:00.363 | INFO     | common.logger:info:46 - 耗时: 2.56秒
+2026-03-11 15:48:00.363 | INFO     | common.logger:info:46 - ==================================================
+2026-03-11 15:48:00.363 | ERROR    | common.logger:error:58 - 钉钉通知发送失败: not enough values to unpack (expected 2, got 0)
